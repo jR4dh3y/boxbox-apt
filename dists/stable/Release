@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sat, 12 Dec 2026 20:43:15 +0000
+Description: BoxBox desktop app
+Label: BoxBox
+Origin: BoxBox
+Suite: stable
+MD5Sum:
+ 7cde56578a1c2618449b4dce88589e88             1122 main/binary-amd64/Packages
+ 440aaa9e776338570fa585c55025a279              734 main/binary-amd64/Packages.gz
+ 9eef09884076d07f42ed3191d2b2654f             1122 main/binary-arm64/Packages
+ 04adefb6617c318f2e84e740ee690dfc              733 main/binary-arm64/Packages.gz
+SHA1:
+ 1b9844d0b44d297aac9eac9a4862760da70d4c4b             1122 main/binary-amd64/Packages
+ d26cddc59e12fd6f0d7a5bac50a6aa43a37d18dc              734 main/binary-amd64/Packages.gz
+ 21cae9a1f9aecaf1c9886143238c2021db36a2fb             1122 main/binary-arm64/Packages
+ ab9ba4021240b5759a368bed5e7d49a17868fa96              733 main/binary-arm64/Packages.gz
+SHA256:
+ bf5adcb28c70f62e95f613e6727b4b77218ac759ddf2281604c2fb11a6ea1d3e             1122 main/binary-amd64/Packages
+ 1e74937c56069d61e1419f227c71722071b44522ea035196959d3063b049ac2b              734 main/binary-amd64/Packages.gz
+ f65def80739eac0efff2b0b5ab6f0985790464acfef0e4647ac7c8fb2d407380             1122 main/binary-arm64/Packages
+ 6f0a29f7b783699624251ce801e8d541fea2bf402a970c4955773df4e7f5fa35              733 main/binary-arm64/Packages.gz
+SHA512:
+ 35c4bd036c3ca3d6db1803e6929a25589181f3a0d8bbe4ef38a73120cffb48ffea82f3d952e94b44edf8a07cb41059638c5032f3c3480ddd6f88c2ad764d39e1             1122 main/binary-amd64/Packages
+ 251cc73a5b95d3dd6684bf76e9b0878769996a7380c639a28c8aeb0f29ef80a5017e6bce78ace40bdeb60071a49b779532de6a3b3424ab7f6e971cefa3d9c1ab              734 main/binary-amd64/Packages.gz
+ c5c21852d48d504377e4cc99a1944507f0ca8ee98fffa388b53af27925bca3e41f41ec5288680c307924f20de58d9f6c472b043d2940ac63b1ffda35cf510ba5             1122 main/binary-arm64/Packages
+ 67fef25c42f94e7d8e1cd2686a38255466203fb1b5822c0232c58b4950d81f631581d7e09a4fb11396aa3dfdbcd7ab4b6a19e7c97f352cb2275bc5117706c25b              733 main/binary-arm64/Packages.gz

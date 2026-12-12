@@ -1,0 +1,22 @@
+Package: boxbox
+Architecture: arm64
+Version: 0.4.2-1
+Priority: optional
+Section: utils
+Maintainer: Radhey Kalra <radheykalra901@gmail.com>
+Installed-Size: 16134
+Depends: libc6 (>= 2.39), libgcc-s1, libxcb1, libxkbcommon0, libxkbcommon-x11-0, libvulkan1, libwayland-client0, libfontconfig1, libglib2.0-bin, xdg-utils
+Recommends: mesa-vulkan-drivers, hicolor-icon-theme
+Suggests: udisks2, gvfs, gvfs-backends, xclip, ffmpeg, poppler-utils
+Filename: pool/main/b/boxbox/boxbox_0.4.2-1_arm64.deb
+Size: 7947350
+MD5sum: bb6c1628b873031f6f2c55527aae9a0c
+SHA1: b14c2358ee22a67860cd4be9f1c2fa954a22596b
+SHA256: 934f2114ff81efe6c0d40da9ca23395cfbfe32c0082088112e105528db22ecab
+SHA512: c008e537e690bc325003d756be5c1fa24a6ba30109a6e4e557b84d45a1bcf21cdff44dd26c77208447ffb267bdc74cb263dadb6276fa58a31f821b7a71c33800
+Homepage: https://boxbox.radhey.dev/
+Description: Native file manager for local files and self-hosted BoxBox servers
+ Browse folders in list or grid view, open several locations in tabs or
+ split panes, and search folders by file name. Connect to a self-hosted
+ BoxBox server to browse its files from the same window.
+
